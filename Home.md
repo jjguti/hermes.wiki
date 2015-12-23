@@ -92,6 +92,8 @@ previously rejected (if they are not very old, of course).
 * **blacklisted_froms**: email accounts you don't want to receive mail
 from. The same caveat as on blacklisted_ips applies.
 
+* **blacklisted_tos**: 
+
 There is no way to whitelist a specific "from" address, as that would
 mean that any spammer guessing it (not that difficult) could easily
 send you spam. Still, almost the same functionality can be achieved
