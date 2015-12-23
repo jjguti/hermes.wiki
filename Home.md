@@ -92,7 +92,7 @@ previously rejected (if they are not very old, of course).
 * **blacklisted_froms**: Remote email accounts you don't want to receive mail
 from. The same caveat as on blacklisted_ips applies.
 
-* **blacklisted_tos**: Local email accounts that will always have their incoming mail greylisted?
+* **blacklisted_tos**: Local email accounts that never receive mail and will always have their incoming mail greylisted.
 
 There is no way to whitelist a specific "from" address, as that would
 mean that any spammer guessing it (not that difficult) could easily
