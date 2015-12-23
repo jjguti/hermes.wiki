@@ -79,3 +79,9 @@ The above options can be translated as follows:
 * That tripet will be greylisted for 4 hours.
 * If the tripet is seen again within 5 minutes of initial connection, it will be greylisted again.
 * If the tripet is seen again after 5 minutes of initial connection, it will pass unhindered, and will subsequently pass unhindered for the next 36 days.
+
+### From src/hermes.cpp
+
+<pre>s.connect("stats.hermes-project.com",11125);</pre>
+
+Hermes connects to remote host stats.hermes-project.com on port 11125, so make sure your proxy/firewall allows for that if you want Stats submission to work.
