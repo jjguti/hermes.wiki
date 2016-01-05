@@ -123,7 +123,7 @@ The above options can be translated as follows:
 
 * Hermes will greylist an email based on IP address of sender, RCPT TO: and MAIL FROM:
 * That triplet will be greylisted for 4 hours.
-* If the triplet is seen again within 5 minutes of initial connection, it will be greylisted again.
+* If the triplet is seen within 5 minutes of initial connection, it will be greylisted again.
 * If the triplet is seen again after 5 minutes of initial connection, it will pass unhindered, and will subsequently pass unhindered for the next 36 days.
 
 ### Stats Submission (from src/hermes.cpp)
