@@ -83,8 +83,8 @@ amount of spam on a particutar email address that has no account, and you don't 
 bother greylisting it. It will be passed to your SMTP server (or the next part of your 
 Mail Transport chain) for dropping (550: Invalid recipient)
 
-* **whitelisted_domains**: The same but for whole domains. I use it
-regularly for customers that complain about the email delay, usually
+* **whitelisted_domains**: List of local domains that you don't want  greylisting
+for I use it regularly for customers that complain about the email delay, usually
 because they receive email from many non-repeating different sources.
 
 * **blacklisted_ips**: IPs of hosts you want to blacklist. Keep in mind
