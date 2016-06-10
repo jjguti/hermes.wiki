@@ -62,7 +62,7 @@ All the **whitelisted*** and **blacklisted*** tables have only one field that
 is the value that you want to blacklist or whitelist. The tables hold
 values for the following:
 
-* **whitelisted_ips**: Lists IPs that can send you email without going
+* **whitelisted_ips**: List of IPs that can send you email without going
 through greylisting.
 
 * **whitelisted_hostnames**: List of remote hostnames that can send you email without
